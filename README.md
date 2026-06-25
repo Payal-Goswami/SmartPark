@@ -271,9 +271,3 @@ After deploying, run migrations/seeds and the ML pipeline once against the
 production `DATABASE_URL` (from your local machine, pointed at the
 production database) — there's no separate "production setup" path, it's the
 same scripts.
-
-## Viva preparation
-
-See [`docs/VIVA_QUESTIONS.md`](docs/VIVA_QUESTIONS.md) for a prepared set of
-likely questions and model answers, covering architecture choices, the ML
-methodology, the suitability scoring formula, and known limitations.
