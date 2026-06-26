@@ -1,4 +1,4 @@
-# SmartPark - Predictive Parking Intelligence Platform
+# SmartPark - Predictive Parking Intelligence Platform (Hackathon project)
 
 SmartPark helps drivers find nearby parking and make better decisions using
 historical analytics and a trained machine learning forecast — instead of
